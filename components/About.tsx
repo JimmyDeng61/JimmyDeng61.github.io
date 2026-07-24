@@ -1,4 +1,5 @@
 import { ArrowUpRight } from "lucide-react";
+import Image from "next/image";
 import Reveal from "./Reveal";
 import SectionHeading from "./SectionHeading";
 
@@ -9,6 +10,9 @@ const cards = [
     title: "ENFJ",
     lines: ["Curious", "Friendly", "Energetic"],
     accent: "bg-sky",
+    image: "/images/about-personality.webp",
+    imageAlt: "阅读中的 Jimmy",
+    imagePosition: "object-[center_38%]",
   },
   {
     number: "02",
@@ -20,6 +24,9 @@ const cards = [
       "Exploring college life",
     ],
     accent: "bg-moss",
+    image: "/images/about-story.webp",
+    imageAlt: "Jimmy 走在森林步道上",
+    imagePosition: "object-[center_62%]",
   },
   {
     number: "03",
@@ -27,6 +34,9 @@ const cards = [
     title: "Always moving.",
     lines: ["Keep learning.", "Keep creating.", "Keep exploring."],
     accent: "bg-ink",
+    image: "/images/about-goal.webp",
+    imageAlt: "Jimmy 坐在湖边眺望远方",
+    imagePosition: "object-center",
   },
 ];
 
@@ -63,16 +73,27 @@ export default function About() {
           {cards.map((card, index) => (
             <Reveal key={card.label} delay={index * 100}>
               <article className="about-card">
-                <div className="flex items-start justify-between">
-                  <span className="card-number">{card.number}</span>
-                  <span className={`card-dot ${card.accent}`} />
+                <div className="about-card-media">
+                  <Image
+                    src={card.image}
+                    alt={card.imageAlt}
+                    fill
+                    sizes="(max-width: 820px) 92vw, 33vw"
+                    className={`object-cover ${card.imagePosition}`}
+                  />
+                  <div className="about-card-index">
+                    <span>{card.number}</span>
+                    <span className={`card-dot ${card.accent}`} />
+                  </div>
                 </div>
-                <p className="card-label">{card.label}</p>
-                <h3>{card.title}</h3>
-                <div className="card-lines">
-                  {card.lines.map((line) => (
-                    <p key={line}>{line}</p>
-                  ))}
+                <div className="about-card-body">
+                  <p className="card-label">{card.label}</p>
+                  <h3>{card.title}</h3>
+                  <div className="card-lines">
+                    {card.lines.map((line) => (
+                      <p key={line}>{line}</p>
+                    ))}
+                  </div>
                 </div>
                 <ArrowUpRight className="card-arrow" size={20} />
               </article>
