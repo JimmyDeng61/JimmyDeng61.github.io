@@ -26,6 +26,17 @@ const favoriteSongs = [
   },
 ];
 
+const readingPhotos = [
+  {
+    src: "/images/reading-bookstore-shelf.webp",
+    alt: "书店里的沟通与成长类书架",
+  },
+  {
+    src: "/images/reading-green-bookshop.webp",
+    alt: "绿意环绕的独立书店",
+  },
+];
+
 export default function ThingsILove() {
   return (
     <section id="loves" className="loves-section">
@@ -87,12 +98,27 @@ export default function ThingsILove() {
                 <BookOpen size={22} />
               </div>
               <p className="panel-kicker">BOOKS THAT INFLUENCED ME</p>
-              <div className="book-cover">
-                <span>HOW TO</span>
-                <strong>WIN FRIENDS</strong>
-                <i>and</i>
-                <strong>INFLUENCE PEOPLE</strong>
-                <small>DALE CARNEGIE</small>
+              <div className="reading-collage">
+                <div className="reading-photo-grid">
+                  {readingPhotos.map((photo) => (
+                    <figure className="reading-photo" key={photo.src}>
+                      <Image
+                        src={photo.src}
+                        alt={photo.alt}
+                        fill
+                        sizes="(max-width: 820px) 42vw, 18vw"
+                        className="object-cover"
+                      />
+                    </figure>
+                  ))}
+                </div>
+                <div className="book-cover">
+                  <span>HOW TO</span>
+                  <strong>WIN FRIENDS</strong>
+                  <i>and</i>
+                  <strong>INFLUENCE PEOPLE</strong>
+                  <small>DALE CARNEGIE</small>
+                </div>
               </div>
               <blockquote>
                 “The ideas I return to when learning how to understand people.”

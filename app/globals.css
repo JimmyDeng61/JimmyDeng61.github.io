@@ -682,13 +682,48 @@ a {
   min-height: 100px;
 }
 
+.reading-collage {
+  position: relative;
+  height: 440px;
+  margin-top: 44px;
+}
+
+.reading-photo-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  height: 340px;
+}
+
+.reading-photo {
+  position: relative;
+  overflow: hidden;
+  background: rgba(250, 248, 243, 0.3);
+}
+
+.reading-photo:nth-child(2) {
+  transform: translateY(20px);
+}
+
+.reading-photo img {
+  transition: transform 650ms cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+.book-panel:hover .reading-photo img {
+  transform: scale(1.035);
+}
+
 .book-cover {
+  position: absolute;
+  z-index: 2;
+  bottom: 0;
+  left: 50%;
   display: flex;
-  width: 75%;
-  min-height: 300px;
-  margin: 55px auto 0;
-  padding: 30px;
-  transform: rotate(3deg);
+  width: 70%;
+  min-height: 215px;
+  margin: 0;
+  padding: 22px;
+  transform: translateX(-50%) rotate(2deg);
   flex-direction: column;
   justify-content: center;
   border: 1px solid rgba(34, 34, 34, 0.18);
@@ -699,7 +734,7 @@ a {
 }
 
 .book-panel:hover .book-cover {
-  transform: rotate(0deg) translateY(-5px);
+  transform: translateX(-50%) rotate(0deg) translateY(-5px);
 }
 
 .book-cover span {
@@ -709,7 +744,7 @@ a {
 
 .book-cover strong {
   font-family: var(--font-display), serif;
-  font-size: clamp(1.7rem, 3vw, 2.8rem);
+  font-size: clamp(1.4rem, 2.4vw, 2.25rem);
   line-height: 0.9;
 }
 
@@ -719,14 +754,14 @@ a {
 }
 
 .book-cover small {
-  margin-top: 30px;
+  margin-top: 20px;
   font-size: 0.55rem;
   letter-spacing: 0.14em;
 }
 
 .book-panel blockquote {
   max-width: 390px;
-  margin: 55px auto 0;
+  margin: 38px auto 0;
   font-family: var(--font-display), serif;
   font-size: 1.2rem;
   font-style: italic;
