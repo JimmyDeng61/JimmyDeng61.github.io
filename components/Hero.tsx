@@ -43,7 +43,7 @@ export default function Hero() {
         <Reveal className="hero-photo-wrap" delay={140}>
           <div className="hero-photo-frame">
             <Image
-              src="/images/hero-portrait.svg"
+              src="/images/hero-portrait.webp"
               alt="Jimmy 的个人照片占位图"
               fill
               priority

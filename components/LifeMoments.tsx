@@ -49,7 +49,7 @@ export default function LifeMoments() {
           </Reveal>
           <Reveal className="sports-photo" delay={120}>
             <Photo
-              src="/images/moment-sports.svg"
+              src="/images/moment-sports.webp"
               alt="校园羽毛球比赛照片占位图"
               label="BADMINTON / CAMPUS"
             />
@@ -65,21 +65,21 @@ export default function LifeMoments() {
           <div className="travel-grid">
             <Reveal delay={60}>
               <Photo
-                src="/images/travel-disney.svg"
+                src="/images/travel-disney.webp"
                 alt="香港迪士尼旅行照片占位图"
                 label="HONG KONG DISNEY"
               />
             </Reveal>
             <Reveal delay={140}>
               <Photo
-                src="/images/travel-beijing.svg"
+                src="/images/travel-beijing.webp"
                 alt="北京什刹海旅行照片占位图"
                 label="BEIJING / SHICHAHAI"
               />
             </Reveal>
             <Reveal delay={220}>
               <Photo
-                src="/images/travel-guangzhou.svg"
+                src="/images/travel-guangzhou.webp"
                 alt="广州新年旅行照片占位图"
                 label="GUANGZHOU / NEW YEAR"
               />
@@ -90,7 +90,7 @@ export default function LifeMoments() {
         <div className="editorial-row food-row">
           <Reveal className="food-photo">
             <Photo
-              src="/images/moment-food.svg"
+              src="/images/moment-food.webp"
               alt="日常美食探索照片占位图"
               label="DAILY TASTE / 2026"
             />
