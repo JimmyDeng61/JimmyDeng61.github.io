@@ -5,6 +5,8 @@
 /.next/
 /out/
 /dist/
+/.vinext/
+/.wrangler/
 
 # production
 /build
