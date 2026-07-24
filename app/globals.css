@@ -555,6 +555,7 @@ a {
 
 .music-panel,
 .book-panel {
+  height: 100%;
   min-height: 650px;
   padding: clamp(28px, 5vw, 58px);
 }
@@ -596,8 +597,59 @@ a {
   line-height: 1;
 }
 
+.music-cover-strip {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 8px;
+  margin-top: 42px;
+}
+
+.music-cover {
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 9 / 16;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 7px;
+  background: rgba(255, 255, 255, 0.06);
+  box-shadow: 0 12px 28px rgba(25, 35, 26, 0.18);
+  transition: transform 320ms ease, box-shadow 320ms ease;
+}
+
+.music-cover:nth-child(odd) {
+  transform: translateY(8px);
+}
+
+.music-cover img {
+  transition: transform 500ms ease, filter 350ms ease;
+}
+
+.music-cover:hover {
+  z-index: 2;
+  transform: translateY(-6px) scale(1.04);
+  box-shadow: 0 18px 36px rgba(25, 35, 26, 0.3);
+}
+
+.music-cover:hover img {
+  transform: scale(1.035);
+  filter: saturate(1.08);
+}
+
+.music-cover > span {
+  position: absolute;
+  right: 7px;
+  bottom: 7px;
+  padding: 4px 5px;
+  border-radius: 999px;
+  color: white;
+  background: rgba(18, 24, 19, 0.68);
+  font-family: var(--font-display), serif;
+  font-size: 0.58rem;
+  font-style: italic;
+  backdrop-filter: blur(6px);
+}
+
 .genre-list {
-  margin-top: 65px;
+  margin-top: 58px;
 }
 
 .genre {
@@ -934,6 +986,28 @@ a {
   .music-panel,
   .book-panel {
     min-height: auto;
+  }
+
+  .music-cover-strip {
+    display: flex;
+    margin-right: -28px;
+    padding: 0 28px 18px 0;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+  }
+
+  .music-cover-strip::-webkit-scrollbar {
+    display: none;
+  }
+
+  .music-cover {
+    flex: 0 0 118px;
+    scroll-snap-align: start;
+  }
+
+  .music-cover:nth-child(odd) {
+    transform: none;
   }
 
   .timeline {

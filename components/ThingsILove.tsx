@@ -1,6 +1,30 @@
 import { BookOpen, Headphones, Music2 } from "lucide-react";
+import Image from "next/image";
 import Reveal from "./Reveal";
 import SectionHeading from "./SectionHeading";
+
+const favoriteSongs = [
+  {
+    src: "/images/music-hotel-lobby.webp",
+    alt: "Hotel Lobby by Ma Siwei",
+  },
+  {
+    src: "/images/music-heartbreak-anniversary.webp",
+    alt: "Heartbreak Anniversary by Giveon",
+  },
+  {
+    src: "/images/music-1000-times.webp",
+    alt: "左转灯 by Patrick Brasca and mac ova seas",
+  },
+  {
+    src: "/images/music-my-love.webp",
+    alt: "My Love by Ailee and Swings",
+  },
+  {
+    src: "/images/music-emergency-contact.webp",
+    alt: "紧急联络人 by Gareth.T",
+  },
+];
 
 export default function ThingsILove() {
   return (
@@ -22,6 +46,21 @@ export default function ThingsILove() {
               </div>
               <p className="panel-kicker">CURRENTLY LISTENING</p>
               <h3>Music</h3>
+
+              <div className="music-cover-strip" aria-label="Favorite songs">
+                {favoriteSongs.map((song, index) => (
+                  <figure className="music-cover" key={song.src}>
+                    <Image
+                      src={song.src}
+                      alt={song.alt}
+                      fill
+                      sizes="(max-width: 820px) 32vw, 9vw"
+                      className="object-cover"
+                    />
+                    <span>0{index + 1}</span>
+                  </figure>
+                ))}
+              </div>
 
               <div className="genre-list">
                 <div className="genre featured">
