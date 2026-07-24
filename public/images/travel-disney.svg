@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1200" viewBox="0 0 900 1200">
+  <defs><linearGradient id="g" y2="1"><stop stop-color="#8BBFE8"/><stop offset=".6" stop-color="#D6C5C7"/><stop offset="1" stop-color="#756579"/></linearGradient></defs>
+  <rect width="900" height="1200" fill="url(#g)"/>
+  <circle cx="715" cy="180" r="90" fill="#FFF3C6" opacity=".8"/>
+  <path d="M130 1070h640V720l-85-70-70 55-60-180-65 180-95-105-80 120-70-60-115 90z" fill="#4E5265" opacity=".82"/>
+  <text x="55" y="80" fill="#fff" font-family="Arial" font-size="21" letter-spacing="7">HONG KONG DISNEY</text>
+</svg>

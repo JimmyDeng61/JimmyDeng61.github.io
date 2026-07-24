@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1000" viewBox="0 0 1400 1000">
+  <defs><linearGradient id="g" y2="1"><stop stop-color="#A9C8D8"/><stop offset="1" stop-color="#526B5B"/></linearGradient></defs>
+  <rect width="1400" height="1000" fill="url(#g)"/>
+  <rect x="80" y="100" width="1240" height="800" rx="8" fill="none" stroke="#fff" stroke-width="7" opacity=".65"/>
+  <path d="M700 100v800M80 500h1240" stroke="#fff" stroke-width="5" opacity=".45"/>
+  <circle cx="1030" cy="430" r="95" fill="#FAF8F3" opacity=".85"/>
+  <path d="M1030 525l-30 170M1030 565l110 105M1020 570L900 675" stroke="#FAF8F3" stroke-width="34" stroke-linecap="round"/>
+  <text x="95" y="950" fill="#fff" font-family="Arial" font-size="24" letter-spacing="8">YOUR BADMINTON MOMENT</text>
+</svg>

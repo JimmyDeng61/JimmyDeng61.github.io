@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1200" viewBox="0 0 900 1200">
+  <defs><linearGradient id="g" y2="1"><stop stop-color="#F2BDAE"/><stop offset=".5" stop-color="#B86D69"/><stop offset="1" stop-color="#563E4C"/></linearGradient></defs>
+  <rect width="900" height="1200" fill="url(#g)"/>
+  <circle cx="160" cy="180" r="105" fill="#F9D376" opacity=".8"/>
+  <path d="M0 920l130-120 110 70 145-230 95 140 150-320 150 460 120-55v335H0z" fill="#3A3943" opacity=".84"/>
+  <path d="M615 460v520M560 700h110M580 590h70" stroke="#F9D376" stroke-width="10" opacity=".7"/>
+  <text x="55" y="80" fill="#fff" font-family="Arial" font-size="21" letter-spacing="7">GUANGZHOU · NEW YEAR</text>
+</svg>

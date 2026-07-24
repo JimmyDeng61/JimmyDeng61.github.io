@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1400" viewBox="0 0 1200 1400">
+  <defs><linearGradient id="g" x2="1" y2="1"><stop stop-color="#E6D6BC"/><stop offset="1" stop-color="#90715E"/></linearGradient></defs>
+  <rect width="1200" height="1400" fill="url(#g)"/>
+  <circle cx="600" cy="720" r="390" fill="#FAF8F3" opacity=".92"/>
+  <circle cx="600" cy="720" r="285" fill="#C7784F"/>
+  <path d="M390 610c110-90 300-80 430 40M380 760c150 100 320 120 460-10M515 485c-50 130-60 260 15 430M695 500c80 135 75 280 5 430" fill="none" stroke="#F1C885" stroke-width="28" stroke-linecap="round"/>
+  <text x="60" y="90" fill="#fff" font-family="Arial" font-size="22" letter-spacing="8">YOUR DAILY TASTE</text>
+</svg>
