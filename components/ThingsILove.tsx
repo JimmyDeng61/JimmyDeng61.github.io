@@ -66,7 +66,7 @@ export default function ThingsILove() {
                       alt={song.alt}
                       fill
                       sizes="(max-width: 820px) 32vw, 9vw"
-                      className="object-cover"
+                      className="object-contain"
                     />
                     <span>0{index + 1}</span>
                   </figure>
